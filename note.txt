@@ -1,1 +1,9 @@
 welcome to github
+
+In this course we will cover 
+pythin 
+ML
+DL
+NLP 
+Gen AI
+Agentic AI
